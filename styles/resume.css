@@ -12,35 +12,52 @@ body, html {
     box-sizing: inherit;
 }
 
-.container {
-
-
+main {
+ height: 100%;
+display: flex;
+flex-wrap: wrap;
+flex: 100%;
+align-items: stretch;
 }
 
-.section {
+#section1 {
     border: solid black;
     display: flex;
-    justify-content: flex-start;
-   align-items: stretch;
+    flex-wrap: wrap;
+    flex: 100%;
 }   
 
-
-
-.boxes {
- border: 1px solid black;
+#section2 {
+    background-color: burlywood;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: stretch;
+    flex: 75%;
+    min-height: 80%;
+}
+
+#section3 {
+    background-color: coral;
+    display: flex;
+    flex: 25%;
+}
+
+#box1 {
+    background-color: lavender;
+    display: flex;
+     flex: 60%;
 }
 
 #box2 {
-    display: flex;
-    flex-wrap: wrap;
-    flex-grow: 3;
-    
+    background-color: cadetblue;
+    flex: 40%;
 }
 #box3 {
+    background-color: beige;
+    width: 100%;
     display: flex;
     flex-wrap: wrap;
-margin-left: auto;
+}
+
+@media screen and  {max-width: 600px;
+
+    
 }
